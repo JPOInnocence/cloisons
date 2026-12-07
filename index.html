@@ -71,9 +71,9 @@ body { font-family: "Avenir Next Condensed", "Arial Narrow", "Helvetica Neue", A
 				return new Response(flux, { status: 200, headers: { 'Content-Type': 'application/wasm' } });
 			});
 		}
-		// L'hébergeur ne sert ni .pck ni .bin : les données du jeu sont publiées sous le nom jeu.1cf9f1b2.pck.wasm.
+		// L'hébergeur ne sert ni .pck ni .bin : les données du jeu sont publiées sous le nom jeu.b26d2d0b.pck.wasm.
 		if (/\.pck(\?.*)?$/.test(url)) {
-			return fetchNatif('jeu.1cf9f1b2.pck.wasm', options);
+			return fetchNatif('jeu.b26d2d0b.pck.wasm', options);
 		}
 		return fetchNatif(ressource, options);
 	};
@@ -82,7 +82,7 @@ body { font-family: "Avenir Next Condensed", "Arial Narrow", "Helvetica Neue", A
 	// comme une lecture audio ordinaire (API Audio Session, Safari 16.4 et suivants), qui passe outre.
 	try { if (navigator.audioSession) { navigator.audioSession.type = 'playback'; } } catch (e) {}
 
-	var GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":2419448,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+	var GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":2450988,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 	var engine = new Engine(GODOT_CONFIG);
 	if (!Engine.isWebGLAvailable()) {
 		echec(new Error('WebGL 2 est indisponible sur ce navigateur.'));
